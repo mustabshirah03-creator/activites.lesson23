@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Hello, World!</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+      <p id="demo"></p>
+      <p id="first"></p>
+      <p id="second"></p>
+      <p id="third"></p>
+      <p id="fourth"></p>
+      <script>
+        //Activity 1
+        var car="honda";
+        var cars=["honda","civic","two doors","1.8","white"]
+        document.write(cars)
+        document.write("<br/>"+cars[0])
+        document.write("<br/>"+cars[4])
+        document.getElementById("demo").innerHTML=cars[3];
+        
+        //Activity 2
+        var fruits=["apples","mango","pineapples","watermelon","kiwi","grapes","cherry","oranges"]
+        document.getElementById("first").innerHTML=fruits.join("*");
+        document.getElementById("second").innerHTML="This is second id "+ fruits.pop()
+        document.getElementById("third").innerHTML="The whole array value "+ fruits
+        document.getElementById("second").innerHTML="This is second id "+ fruits.pop()
+        document.getElementById("third").innerHTML="The whole array value "+ fruits
+        
+        //Activity 3
+        function add(a,b){
+          return a+b;
+        }
+        function average(a,b){
+          return (a+b)/2;
+        }
+        var result=average(23,45)
+        document.getElementById("fourth").innerHTML="<br/> The average is: "+ result;
+        
+        var numbers=[10,12,34,55,67,89]
+        for(i=0; i<numbers.length; i++)
+        {
+          document.write("<br/>"+numbers[i])
+        }
+        </script>
+  </body>
+</html>
